@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="Images/icono.png" type="image/x-icon">
+  <title>JARABES</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background-image: url(Images/fonja.png); }
+    .navbar { position: fixed; top: 25px; left: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 25px 40px; border-radius: 0; z-index: 100; background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px); box-shadow: 0 6px 20px rgba(0,0,0,0.15);  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; }
+     /* Menú superior */
+    .navbar .logo { font-size: 30px; font-weight: bold; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+    .navbar nav a { color: rgb(3, 16, 51); margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .navbar nav a:hover { text-decoration: none; }
+    /* Contenido principal */
+    .main-content { padding: 40px 20px; max-width: 800px; margin: auto; background-color: white; margin-top: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+    .main-content h1 { color: #003366; text-align: center;}
+    form { margin-top: 30px; }
+    label { display: block; margin-top: 15px; font-weight: bold; }
+    input { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px; }
+    .pay-button { background-color: #007BFF; color: white; padding: 15px 30px; font-size: 16px; border: none; border-radius: 5px; cursor: pointer; margin-top: 20px; width: 100%; }
+    .pay-button:hover {  background-color: #0056b3;  }
+    .confirmation { margin-top: 20px; font-size: 18px; color: green; font-weight: bold; text-align: center; }
+    .contenedor {position: relative; margin-top: 160px; left: 50%; transform: translateX(-50%); width: 70%; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 30px 25px; border-radius: 15px;
+    z-index: 100; background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); box-shadow: 0 8px 25px rgba(0,0,0,0.25);}
+    .contenedor h2 { color: none; margin-bottom: 10px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+    .contenedor p { color: #333; line-height: 1.6; text-align: justify; font-family: Georgia, 'Times New Roman', Times, serif; }
+  </style>
+</head>
+<body>
+
+  <!-- Menú superior -->
+  <div class="navbar">
+    <div class="logo" style="font-size: 35px;">FARGES</div>
+    <nav>
+      <a href="menu.html">INICIO</a>
+      <a href="jarabe.php">NUEVO PRODUCTO</a>
+      <a href="modificar_jarabes.html">MODIFICAR</a>
+      <a href="reporte2.php">REPORTES</a>
+    </nav>
+  </div>
+
+  <div class="contenedor">
+    <h2>JARABES</h2>
+    <p>
+        Farmacéuticamente, un jarabe es una solución acuosa concentrada de sacarosa u otro edulcorante, que puede o no contener principios activos. <br>
+<strong><em>• Principios Activos:</em></strong> Sustancias con acción terapéutica (ej. antibióticos, antihistamínicos, vitaminas).<br>
+<strong><em>• Vehículo:</em></strong> Generalmente agua purificada. El azúcar (o sustituto) proporciona dulzura, viscosidad y ayuda a enmascarar sabores desagradables o amargos.<br>
+<strong><em>• Excipientes:</em></strong> Incluyen conservantes antimicrobianos para evitar la proliferación de microorganismos, así como agentes saborizantes y colorantes para mejorar la palatabilidad y el atractivo visual. <br><br>
+
+<strong>TIPOS DE JARABES</strong><br>
+Los jarabes se pueden clasificar de varias maneras: <br>
+<strong>- Jarabe Simple (o Vehículo):</strong> Contiene agentes saborizantes pero no ingredientes medicinales activos.<br>
+<strong>- Jarabe Medicamentoso:</strong> Contiene uno o más agentes terapéuticos activos para tratar afecciones específicas.<br>
+
+<strong>Según su Base:</strong><br>
+<em>- A base de azúcar:</em> Utilizan soluciones concentradas de sacarosa (mínimo 45% m/m).<br>
+<em>- Artificiales:</em> Formulados con edulcorantes y agentes espesantes artificiales. <br><br>
+
+<strong>Ventajas Farmacéuticas</strong><br>
+Los jarabes son muy populares por sus ventajas: <br>
+<em>- Facilidad de Administración:</em> Ideales para niños y ancianos.<br>
+<em>- Enmascaramiento del Sabor:</em> Ocultan sabores desagradables.<br>
+<em>- Biodisponibilidad y Rapidez:</em> Mayor solubilidad y acción más rápida del fármaco.<br>
+<em>- Flexibilidad de Dosificación:</em> Dosificación en volumen (cucharaditas o jeringas).<br>
+<em>- Estabilidad:</em> El azúcar actúa como conservante mejorando estabilidad. <br>
+    </p>
+  </div>
+
+</body>
+</html>

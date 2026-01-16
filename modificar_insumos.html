@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modificar Inventario - Insumos</title>
+  <link rel="icon" type="image/x-icon" href="Images/icono.png">
+  <style>
+    body {margin:0; font-family:Arial, sans-serif; background-image:url("Images/fonis.png"); background-size:cover; background-attachment:fixed; padding-top:140px;}
+    .navbar { position: fixed; top: 25px; left: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 25px 40px; border-radius: 0; z-index: 100; background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px); box-shadow: 0 6px 20px rgba(0,0,0,0.15);  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; }
+     /* Menú superior */
+    .navbar .logo { font-size: 30px; font-weight: bold; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+    .navbar nav a { color: rgb(3, 16, 51); margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .navbar nav a:hover { text-decoration: none; }
+    .contenedor {width:90%; max-width:1100px; margin:30px auto; background:rgba(255,255,255,0.9); border-radius:14px; padding:24px 32px; box-shadow:0 8px 24px rgba(0,0,0,0.2);}
+    h1 {text-align:center; color:#00254d; font-size:30px; margin:0 0 18px;}
+    table {width:100%; border-collapse:collapse; border-radius:12px; overflow:hidden; margin-top:10px;}
+    th, td {padding:12px; border:1px solid #ddd; text-align:center;}
+    th {background:#007bff; color:#fff; text-transform:uppercase; font-size:14px;}
+    tr:hover {background:rgba(0,123,255,0.10);}
+    .fila-roja {background-color:#f8d7da !important;}
+    .fila-amarilla {background-color:#fff3cd !important;}
+    .fila-verde {background-color:#d4edda !important;}
+    button.accion {padding:8px 10px; border:none; border-radius:8px; cursor:pointer; margin:0 4px;}
+    button.editar {background:#17a2b8; color:#fff;}
+    button.eliminar {background:#dc3545; color:#fff;}
+    button.accion:hover {opacity:0.9;}
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo" style="font-size: 35px;">FARGES</div>
+    <nav>
+    <a href="menu.html">INICIO</a>
+    <a href="insumos.php">NUEVO INSUMO</a>
+    <a href="modificar_insumos.html">MODIFICAR INSUMOS</a>
+    </nav>
+  </div>
+
+  <div class="contenedor">
+    <h1>Modificar inventario de insumos</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Cantidad</th>
+          <th>Código</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-insumos"></tbody>
+    </table>
+  </div>
+
+  <!-- Librerías necesarias -->
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/log.js/modificar_insumos.js"></script>
+</body>
+</html>

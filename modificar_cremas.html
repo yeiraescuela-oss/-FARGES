@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modificar Inventario - Cremas</title>
+  <link rel="icon" href="Images/icono.png" type="image/x-icon">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("Images/foncre.png");
+      background-size: cover;
+      background-attachment: fixed;
+      padding-top: 150px;
+    }
+
+    .navbar .logo { font-size: 40px; 
+      font-weight: bold; 
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+    .navbar nav a { 
+      color: rgb(3, 16, 51); 
+      margin: 0 15px; 
+      text-decoration: none; 
+      font-weight: bold; 
+    }
+
+    .navbar nav a:hover { 
+      text-decoration: none; 
+    }
+
+    .navbar {
+      position: fixed;
+      top: 25px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 25px 40px;
+      border-radius: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    }
+
+    .contenedor {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 25px 35px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(12px);
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .contenedor h1 {
+      text-align: center;
+      font-size: 32px;
+      font-family: "Lucida Sans", sans-serif;
+      color: #00254d;
+      margin-bottom: 35px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 15px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    th {
+      background: #0066ff;
+      color: white;
+      padding: 12px;
+      text-transform: uppercase;
+    }
+
+    td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tr:hover {
+      background: rgba(0, 102, 255, 0.12);
+      transition: 0.2s;
+    }
+
+    .fila-roja { background-color: #f8d7da !important; }
+    .fila-amarilla { background-color: #fff3cd !important; }
+    .fila-verde { background-color: #d4edda !important; }
+  </style>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo" style="font-size: 35px;">FARGES</div>
+    <nav>
+    <a href="menu.html">INICIO</a>
+    <a href="cremas.php">NUEVA CREMA</a>
+    <a href="modificar_cremas.html">MODIFICAR CREAMAS</a>
+    </nav>
+  </div>
+
+  <div class="contenedor">
+    <h1>Modificar Inventario de Cremas</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Cantidad</th>
+          <th>Código</th>
+          <th>Caducidad</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-cremas"></tbody>
+    </table>
+  </div>
+
+  <!-- Librerías necesarias -->
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/log.js/modificar_cremas.js"></script>
+</body>
+</html>
